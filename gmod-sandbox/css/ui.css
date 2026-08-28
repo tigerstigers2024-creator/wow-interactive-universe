@@ -1,0 +1,149 @@
+#uiPanel {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background: rgba(10, 26, 58, 0.9);
+    border: 2px solid #00ff88;
+    border-radius: 10px;
+    padding: 15px;
+    box-shadow: 0 0 20px rgba(0, 255, 136, 0.3);
+    z-index: 100;
+    max-width: 350px;
+}
+
+#menuBar {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 15px;
+    flex-wrap: wrap;
+}
+
+.menuBtn {
+    background: linear-gradient(135deg, #00ff88, #00ccff);
+    border: none;
+    padding: 8px 12px;
+    border-radius: 6px;
+    color: #000814;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+    font-size: 12px;
+}
+
+.menuBtn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 15px rgba(0, 255, 136, 0.6);
+}
+
+.menuBtn:active {
+    transform: scale(0.95);
+}
+
+.menu {
+    background: rgba(20, 40, 70, 0.95);
+    border: 1px solid #00ccff;
+    border-radius: 8px;
+    padding: 12px;
+    margin-bottom: 15px;
+    max-height: 300px;
+    overflow-y: auto;
+}
+
+.menu.hidden {
+    display: none;
+}
+
+.menu h3 {
+    color: #00ff88;
+    margin-bottom: 10px;
+    font-size: 14px;
+    text-shadow: 0 0 10px #00ff88;
+}
+
+.propsList,
+.toolsList {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+}
+
+.propBtn,
+.toolBtn {
+    background: linear-gradient(135deg, rgba(0, 255, 136, 0.2), rgba(0, 204, 255, 0.2));
+    border: 1px solid #00ff88;
+    padding: 8px;
+    border-radius: 5px;
+    color: #00ff88;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 12px;
+    transition: all 0.2s;
+}
+
+.propBtn:hover,
+.toolBtn:hover {
+    background: linear-gradient(135deg, rgba(0, 255, 136, 0.4), rgba(0, 204, 255, 0.4));
+    box-shadow: 0 0 10px rgba(0, 255, 136, 0.5);
+    transform: translateY(-2px);
+}
+
+.propBtn:active,
+.toolBtn:active {
+    transform: translateY(0);
+}
+
+.statsPanel {
+    background: rgba(20, 40, 70, 0.8);
+    border: 1px solid #00ccff;
+    border-radius: 8px;
+    padding: 10px;
+}
+
+.stat {
+    color: #00ccff;
+    font-size: 12px;
+    margin: 5px 0;
+    text-shadow: 0 0 5px #00ccff;
+}
+
+.stat span {
+    color: #00ff88;
+    font-weight: bold;
+}
+
+#infoPanel {
+    position: absolute;
+    bottom: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: rgba(10, 26, 58, 0.9);
+    border: 2px solid #00ff88;
+    border-radius: 8px;
+    padding: 12px 20px;
+    color: #00ff88;
+    font-size: 12px;
+    text-shadow: 0 0 10px #00ff88;
+    text-align: center;
+    z-index: 100;
+}
+
+#infoPanel div {
+    margin: 3px 0;
+}
+
+@media (max-width: 768px) {
+    #uiPanel {
+        max-width: 280px;
+        padding: 10px;
+    }
+
+    .menuBtn {
+        font-size: 10px;
+        padding: 6px 10px;
+    }
+
+    .propsList,
+    .toolsList {
+        grid-template-columns: 1fr;
+    }
+}
