@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GMOD Sandbox - Physics Playground</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/ui.css">
+</head>
+<body>
+    <div id="gameContainer">
+        <canvas id="gameCanvas"></canvas>
+        
+        <!-- UI Panel -->
+        <div id="uiPanel">
+            <div id="menuBar">
+                <button id="spawnBtn" class="menuBtn">📦 Spawn Object</button>
+                <button id="toolsBtn" class="menuBtn">🔧 Tools</button>
+                <button id="settingsBtn" class="menuBtn">⚙️ Settings</button>
+                <button id="resetBtn" class="menuBtn">🔄 Reset</button>
+            </div>
+
+            <!-- Spawn Menu -->
+            <div id="spawnMenu" class="menu hidden">
+                <h3>Spawn Objects</h3>
+                <div id="propsList" class="propsList">
+                    <button class="propBtn" data-prop="cube">📦 Cube</button>
+                    <button class="propBtn" data-prop="sphere">🔵 Sphere</button>
+                    <button class="propBtn" data-prop="box">📫 Box</button>
+                    <button class="propBtn" data-prop="cylinder">🔷 Cylinder</button>
+                    <button class="propBtn" data-prop="pyramid">🔺 Pyramid</button>
+                    <button class="propBtn" data-prop="platform">📐 Platform</button>
+                </div>
+            </div>
+
+            <!-- Tools Menu -->
+            <div id="toolsMenu" class="menu hidden">
+                <h3>Tools</h3>
+                <button class="toolBtn" data-tool="grab">✋ Grab Tool</button>
+                <button class="toolBtn" data-tool="push">💪 Push Tool</button>
+                <button class="toolBtn" data-tool="remove">🗑️ Remove Tool</button>
+                <button class="toolBtn" data-tool="paint">🎨 Paint Tool</button>
+                <button class="toolBtn" data-tool="explode">💥 Explode Tool</button>
+            </div>
+
+            <!-- Stats -->
+            <div id="statsPanel" class="statsPanel">
+                <div class="stat">Objects: <span id="objectCount">0</span></div>
+                <div class="stat">FPS: <span id="fps">60</span></div>
+                <div class="stat">Gravity: <span id="gravityValue">9.8</span></div>
+            </div>
+        </div>
+
+        <!-- Info Panel -->
+        <div id="infoPanel" class="infoPanel">
+            <div>LEFT CLICK: Select • DRAG: Move • RIGHT CLICK: Rotate • SCROLL: Zoom</div>
+            <div>Current Tool: <span id="currentTool">Grab</span></div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="js/utils.js"></script>
+    <script src="js/physics.js"></script>
+    <script src="js/objects.js"></script>
+    <script src="js/player.js"></script>
+    <script src="js/tools.js"></script>
+    <script src="js/ui.js"></script>
+    <script src="js/engine.js"></script>
+</body>
+</html>
